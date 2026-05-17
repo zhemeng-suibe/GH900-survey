@@ -1,0 +1,7 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*屏幕截图*.png
+练习截图/
